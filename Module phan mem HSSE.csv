@@ -1,0 +1,394 @@
+﻿STT,Module,Chức năng từng Module,Chức năng chi tiết,Dữ liệu đầu vào,Dữ liệu đầu ra,Hiện trạng,"Tài liệu tham khảo
+(QT/BM liên quan)",Ghi chú
+1,1. Chính sách & Tuân thủ,Quản lý hồ sơ pháp lý,"- Quản lý giấy phép môi trường, PCCC, ATLĐ, phóng xạ…
+- Quản lý hồ sơ kiểm định thiết bị AT nghiêm ngặt (cẩu, bình áp lực, thang máy…)
+- Cảnh báo hết hạn, sắp đến kỳ kiểm định
+- Lịch sử kiểm định & đơn vị thực hiện
+- Theo dõi trạng thái tuân thủ pháp lý theo từng văn bản/yêu cầu
+- Gắn trách nhiệm tuân thủ cho đơn vị/bộ phận liên quan
+- Theo dõi hành động khắc phục (CAPA) phát sinh từ yêu cầu pháp luật.
+- Thanh tra - kiểm tra CQCN","A. Dữ liệu văn bản pháp lý: Mã văn bản; Tên văn bản; Loại văn bản; Ngày ban hành; Ngày hiệu lực; Ngày hết hiệu lực (nếu có); Cơ quan ban hành; Nội dung tóm tắt; File đính kèm (PDF/Word); Đơn vị áp dụng; Người cập nhật.
+B. Dữ liệu giấy phép: Loại giấy phép (môi trường, PCCC, ATLĐ…); Số giấy phép; Ngày cấp; Ngày hết hạn; Cơ quan cấp; Phạm vi áp dụng; File đính kèm; Trạng thái hiệu lực.
+C. Dữ liệu kiểm định thiết bị: Danh mục thiết bị kiểm định; Mã/ID thiết bị; Loại thiết bị (cẩu, bình áp lực…); Đơn vị kiểm định; Ngày kiểm định; Kết quả kiểm định; Ngày hết hạn kiểm định; Chu kỳ kiểm định; File chứng nhận kiểm định.
+D. Dữ liệu vận hành & cảnh báo: Ngày hiện tại hệ thống; Ngưỡng cảnh báo (trước X ngày); Trạng thái hiệu lực (còn hạn/sắp hết hạn/hết hạn)
+E. Dữ liệu đánh giá tuân thủ pháp lý:
+Mức độ rủi ro pháp lý (Cao/Trung bình/Thấp); Trạng thái tuân thủ (Đáp ứng/Chưa đáp ứng); Đơn vị chịu trách nhiệm; Hành động khắc phục liên quan (ID CAPA nếu có).","A. Báo cáo văn bản pháp lý: Danh sách văn bản pháp lý đã lưu trữ; Thông tin chi tiết từng văn bản; Trạng thái hiệu lực (còn hiệu lực/hết hiệu lực); Báo cáo tổng hợp theo loại/thời gian; File export danh mục văn bản.
+B. Báo cáo giấy phép: Danh sách giấy phép; Trạng thái hiệu lực (còn hạn/sắp hết hạn/hết hạn); Danh sách giấy phép sắp hết hạn; Thông tin chi tiết giấy phép.
+C. Báo cáo kiểm định thiết bị: Danh sách thiết bị đến hạn kiểm định; Lịch sử kiểm định thiết bị; Kết quả kiểm định; Danh sách thiết bị quá hạn kiểm định.
+D. Cảnh báo & nhắc việc: Cảnh báo văn bản sắp hết hiệu lực; Cảnh báo giấy phép sắp hết hạn; Cảnh báo thiết bị sắp đến hạn kiểm định; Thông báo quá hạn kiểm định/giấy phép.
+E. Báo cáo & Dashboard tuân thủ pháp lý: Danh sách yêu cầu pháp lý chưa đáp ứng; Báo cáo rủi ro tuân thủ theo lĩnh vực/bộ phận; Dashboard theo dõi tình trạng tuân thủ pháp lý.
+F.Đợt/kỳ thanh tra-kiểm tra, nôi dung, kết quả, khắc phục (nếu có)","1. Đối với ""Văn bản pháp lý/Báo cáo định kỳ"": Việc quản trị thời hạn bằng file excel thủ công
+2. Đối với việc ""kiểm định"": Việc theo dõi thời hạn bằng file excel, chưa cảnh báo đến hạn.
+Kết quả kiểm định => scan file lưu trữ => nhập vào file theo dõi => cập nhật thời hạn => cảnh báo/nhắc nhở đến đối tượng liên quan.",,
+2,,Quản lý hợp đồng HSSE,"- Lưu trữ & theo dõi hợp đồng HSSE (môi trường, PCCC, y tế…)
+- Cảnh báo hết hạn hợp đồng & gia hạn.
+- Quản lý danh sách Nhà thầu/ NCC, hồ sơ năng lực của từng NCC  liên kết với từng hợp đồng
+- Theo dõi lịch sử thực hiện và đánh giá NCC
+-'Theo dõi tình trạng thanh toán của NCC/NT","- Mã hợp đồng
+- Tên hợp đồng
+- Loại hợp đồng (Môi trường/PCCC/Y tế/ATLĐ/khác)
+- Nhà thầu/đối tác
+- Phạm vi HSE áp dụng
+- Ngày ký hợp đồng
+- Ngày hiệu lực – ngày hết hạn
+- Điều khoản HSE chính
+- File hợp đồng đính kèm
+'- Hồ sơ năng lực của từng NT
+- Số đợt thanh toán, KL thanh toán và giá trị thanh toán
+- Đơn vị quản lý
+- Người phụ trách.","- Danh sách hợp đồng HSSE đang quản lý
+- Trạng thái hợp đồng (còn hiệu lực/sắp hết hạn/đã hết hạn)
+- Thông báo cảnh báo hết hạn & cần gia hạn (theo mốc thời gian 90-60-30 ngày)
+- Báo cáo thống kê hợp đồng theo loại/nhà thầu/thời gian
+'- Báo cáo giá trị thanh toán
+-  Truy xuất  hợp đồng HSSE xuất file (PDF/Excel).
+- Theo dõi đánh giá lịch sử NT/NCC, xếp loại phân hạng 
+- Liên kết NCC với HĐ, xem NCC có bao nhiêu HĐ/ thực hiện bao nhiêu mảng công việc, khối lượng thực hiện, giá trị thực hiện theo tháng/ năm","-Hiện trạng các đầu mối từng mảng tự theo dõi quản lý, k có thư mục chung của phòng
+-Không có báo cáo tổng thể, nhân sự từng mảng sẽ tự theo dõi và tự báo cáo, không có quản lý trên hệ thống và k có đầu mối tổng hợp theo dõi toàn bộ HĐ của phòng
+- Theo dõi thanh toán, hợp đồng bằng thủ công theo file excel
+-Hồ sơ thanh toán, hợp đồng đang bị lưu trữ phân tán",,
+3,2. An toàn lao động,Nhận diện mối nguy & Đánh giá rủi ro,"- Lập & quản lý bảng nhận diện mối nguy và đánh giá rủi ro theo công việc, khu vực, thiết bị
+- Ma trận rủi ro (5x5) — phân loại mức độ: thấp, trung bình, cao, rất cao
+- Biện pháp kiểm soát rủi ro theo phân cấp
+- Xem xét và cập nhật định kỳ hoặc khi thay đổi công việc
+- Liên kết HIRA với giấy phép làm việc, đào tạo, PPE.","- Tên hoạt động/công việc
+- Mô tả công việc
+- Mối nguy (Hazard)
+- Hậu quả tiềm ẩn
+- Xác suất (Likelihood)
+- Mức độ ảnh hưởng (Severity)
+- Biện pháp kiểm soát hiện tại
+- Người đánh giá
+- Ngày đánh giá.","- Kết quả mức độ rủi ro (Risk level)
+- Ma trận rủi ro
+- Danh sách biện pháp kiểm soát đề xuất
+- Trạng thái phê duyệt
+- Báo cáo tổng hợp rủi ro
+- Dữ liệu rủi ro làm cơ sở cho cấp giấy phép làm việc và biện pháp an toàn.
+- Dashboard theo mức độ rủi ro.","Việc theo dõi đánh giá rủi ro và nhắc nhở BP thực hiện một cách thủ công.
++ Tháng 01 hàng năm, P.ATMT thông báo đến BP thực hiện rà soát đánh giá rủi ro theo từng vị trí công việc => BP thực hiện rà soát trình ký => thông tin đến P.ATMT theo dõi, kiểm soát.
++ Tháng 12 hàng năm, P.ATMT đến BP thực hiện đánh giá hiệu lực đánh giá rủi ro => BP thực hiện rà soát => thông tin đến P.ATMT",,
+4,,"Quản lý tai nạn, sự cố & Near-miss","- Ghi nhận tai nạn lao động, sự cố, near-miss
+- Phân loại sự cố theo mức độ & loại hình
+- Khắc phục phòng ngừa
+- Cảnh báo quá hạn
+- Phân tích nguyên nhân gốc rễ
+- Thống kê xu hướng & phân tích theo thời gian/khu vực
+- Báo cáo tổng quan.","Nguồn ghi nhận (nội bộ / nhà thầu / kiểm tra hiện trường):
+- Mã sự cố/tai nạn/... (auto/manual)
+- Ngày giờ xảy ra
+- Địa điểm
+- Loại (tai nạn, near-miss…)
+- Mô tả sự cố/tai nạn/...
+- Mức độ nghiêm trọng
+- Người báo cáo
+- Đơn vị liên quan
+- Hình ảnh/video/biên bản
+- Nhân sự liên quan.","- Hồ sơ sự cố/tai nạn/... được tạo trong hệ thống
+- Trạng thái xử lý (mới/đang xử lý/đóng)
+- Thông báo đến các bên liên quan
+- Báo cáo thống kê sự cố/tai nạn/... theo thời gian
+- File báo cáo (PDF/Excel).","Hồ sơ TNLĐ, sự cố được cập nhật, theo dõi thủ công.
+Kết quả điều tra/xử lỳ sau khi phê duyệt => chuyển cho BP => BP thực hiện lưu trữ trên ổ đĩa/thư viện nội bộ => cập nhật nội dung khắc phục, phòng ngừa vào file excel => theo dõi, nhắc nhở thực hiện khắc phục => cập nhật kết quả hoàn thành => kết thúc",,
+5,,Kiểm tra ATVSLĐ,"- Lập kế hoạch kiểm tra định kỳ/Đột xuất theo lịch và khu vực
+- Thực hiện checklist kiểm tra số trên di động
+- Ghi nhận phát hiện, phân loại cấp độ, gán CAPA
+- Theo dõi tỷ lệ tuân thủ theo khu vực và thời gian
+- Kiến nghị/Không phù hợp/Cải tiến
+- Báo cáo kết quả kiểm tra và xu hướng phát hiện.","- Kế hoạch kiểm tra (lịch, khu vực, hạng mục)
+- Checklist kiểm tra theo loại công việc/khu vực
+- Thông tin đoàn kiểm tra người kiểm tra
+- Kết quả đánh giá từng điểm kiểm tra
+- Hình ảnh, video, biên bản hiện trường
+- Phân loại phát hiện (phù hợp/không phù hợp/nguy cơ)
+- Đề xuất CAPA nếu có.","- Báo cáo kết quả kiểm tra hiện trường
+- Danh sách phát hiện & mức độ rủi ro
+- CAPA được khởi tạo từ kiểm tra
+- Theo dõi, phân tích xu hướng vi phạm theo khu vực/thời gian
+- Dashboard tuân thủ an toàn hiện trường.","P.ATMT: Việc lập kế hoạch dựa vào dữ liệu TNLĐ, sự cố, tuân thủ quy định của BP
+BP: lập kế hoạch năm => lập kế hoạch tháng => thực hiện audit => ghi nhận và tổng hợp các phát hiện vào file theo dõi => đề xuất các biện pháp khắc phục =>báo cáo KQ thực hiện hàng tháng.
+Hiện trạng:
+Việc theo dõi khắc phục chưa sâu sát => BP chuyên môn chỉ ra mới thực hiện ra soát 1 cách thủ công, chưa tự động cảnh báo khi đến hạn.
+BP chưa theo dõi, thống kê và phân tích đánh giá tình hình tuân thủ QĐ ATLĐ tại BP
+Đối với P.CHN:
+Chưa theo dõi, quản lý kế hoạch của BP 1 cách hệ thống.
+Việc quản lý tổng hợp HV/ĐK KAT thực hiện thủ công
+Việc triển khai audit tại hiện trường thực hiện khá thủ công: audit => phát hiện HV.ĐK KAT =>chụp hình, ghi nhận vào sổ => cập nhật vào file tổng hợp => gửi cho BP khắc phục => theo dõi => BP gửi lại KQ khắc phục.
+",,
+6,,Quản lý giấy phép làm việc,"- Giấy phép làm việc nóng, làm việc trên cao, không gian hạn chế, điện…
+- Workflow phê duyệt điện tử đa cấp
+- Gắn ĐGRR, biện pháp AT, tình trạng đào tạo và chứng chỉ an toàn của NLĐ tham gia
+- Theo dõi hiệu lực, đóng giấy phép sau hoàn thành
+- Báo cáo số lượng và loại giấy phép theo thời gian.","- Số giấy phép làm việc
+- Loại giấy phép (làm việc nóng, trên cao, không gian hạn chế, điện, nâng hạ…)
+- Công việc thực hiện
+- Địa điểm/khu vực làm việc
+- Thời gian hiệu lực (từ ngày – đến ngày)
+- Work flow phê duyệt (người lập – người kiểm tra – người phê duyệt)
+- Danh sách người lao động tham gia
+- Đánh giá rủi ro/biện pháp an toàn đi kèm
+- File giấy phép & JSA đính kèm
+- Người cấp phép.","- Danh sách giấy phép làm việc theo trạng thái
+- Trạng thái giấy phép (chờ duyệt/đang hiệu lực/đã đóng /hết hạn)
+- Thông báo giấy phép sắp hết hiệu lực
+- Báo cáo số lượng giấy phép theo loại/thời gian/khu vực
+- Hồ sơ giấy phép hoàn chỉnh sau khi kết thúc công việc.","Hiện tại đã  có Eoffcie để BP lập giấy phép làm việc: hệ thống cho phép theo dõi tình trạng, khu vực sử dụng GPLV...
+Tuy nhiên, việc lập GPLV chưa gắn với 1 yêu cầu bắt buộc của hệ thống. Ví dụ:
+NM lập kế hoạch bảo trì, kế hoạch này có một số công việc liên quan đến hàn cắt, không gian hạn chế tuy nhiên chưa có cơ chế cảnh báo phải lập GPLV trước khi triển khai thực hiện.",,
+7,,Quản lý đào tạo an toàn và chứng chỉ HSSE,"- Lập matrix đào tạo HSSE cho cả KLH, có liên kết dữ liệu nhân sự 
+- Lập kế hoạch đào tạo AT năm  (theo luật, nội bộ, nhà thầu)
+- Quản lý nội dung, giảng viên, địa điểm, lịch học
+- Ghi nhận kết quả đào tạo, điểm thi, đánh giá
+- Quản lý chứng chỉ AT: loại, ngày cấp, ngày hết hạn
+- Cảnh báo chứng chỉ sắp hết hạn cần gia hạn
+- Báo cáo tỷ lệ hoàn thành đào tạo theo loại, bộ phận, nhân viên.","- Tên khóa đào tạo
+- Nội dung đào tạo
+- Đối tượng tham gia
+- Thời gian/địa điểm
+- Giảng viên
+- Danh sách học viên
+- Tài liệu đào tạo
+- Kết quả kiểm tra.","- Matrix đào tạo HSSE
+- Kế hoạch đào tạo hàng năm phân theo KLH, BP/NM
+- Danh sách khóa đào tạo
+- Danh sách NLĐ đủ/không đủ điều kiện tham gia công việc theo đào tạo
+- Danh sách học viên đã tham gia
+- Kết quả đào tạo (đạt/không đạt), cảnh báo đào tạo
+- Chứng nhận đào tạo
+- Báo cáo tỷ lệ hoàn thành (theo luật, nội bộ, nhà thầu)
+- Dashboard đào tạo.","Hiện tại chưa có matrix đào tạo HSSE theo vị trí công việc
+Kế hoạch đào tạo hằng năm được theo dõi thủ công qua excel, mất thời gian và có thể thiếu sót đối tượng học (nhân viên chuyển việc, thay đổi vị trí...)",,
+8,,Quản lý Vật tư & Thiết bị An toàn,"- Danh mục vật tư, thiết bị theo loại công việc và khu vực làm việc
+- Cấp phát/thu hồi tái sử dụng vật tư, thiết bị - ghi nhận người nhận, số lượng, ngày,...
+- Tự động cập nhật thay đổi, thêm mới khi có sự thay đổi về thông tin nhân sự, vị trí HRM
+- Tự động gắn định mức cấp phát vật tư và thiết bị theo vị trí, khu vực công việc
+- Theo dõi vòng đời vật tư, thiết bị: hạn sử dụng, tần suất thay thế
+- Quản lý tồn kho vật tư, thiết bị & cảnh báo sắp hết, đề xuất mua
+- Thống kê chi phí vật tư, thiết bị theo bộ phận/năm
+- Ghi nhận log/audit hệ thống.","A. Dữ liệu danh mục (Master data): Danh mục PPE (mã, tên, loại, tiêu chuẩn, đơn vị tính), Nhóm PPE (bảo hộ đầu, tay, mắt, hô hấp…), Danh mục nhà cung cấp, Danh mục kho/khu vực lưu trữ, Danh mục bộ phận/phòng ban, Danh mục vị trí công việc
+B. Dữ liệu định mức & quy định: Định mức cấp phát PPE theo vị trí công việc, Chu kỳ thay thế / hạn sử dụng từng loại PPE, Tiêu chuẩn sử dụng PPE theo khu vực/công việc
+C. Dữ liệu nhập – xuất – tồn: Phiếu nhập kho PPE (số lượng, giá, ngày nhập, NCC), Phiếu xuất/cấp phát PPE (người nhận, bộ phận, số lượng), Điều chuyển PPE giữa kho/khu vực (nếu có), Tồn kho thực tế
+D. Dữ liệu vận hành: Thông tin người nhận PPE, Lịch sử sử dụng PPE (nếu theo dõi cá nhân), Tình trạng PPE (mới, đang dùng, hỏng, hết hạn), Thông tin kiểm tra định kỳ PPE (nếu có)
+E. Dữ liệu tài chính: Đơn giá PPE, Chi phí mua sắm, Chi phí cấp phát theo bộ phận.","A. Kết quả thực hiện cấp phát: 
+- Danh sách/dữ liệu cấp phát vật tư & thiết bị theo con người, theo Tổ, theo Xưởng, Đơn vị.
+- Danh sách/ dữ liệu chưa cấp phát theo thời hạn tương ứng.
+- Hồ sơ ký xác nhận cấp phát của người nhận
+- Dữ liệu cấp phát liên kết với phần mềm SAP tạo ra phiếu xuất vật tư trên PM SAP.
+B. Báo cáo vận hành: Danh sách PPE theo loại/nhóm/khu vực, Báo cáo tồn kho PPE (hiện tại, tối thiểu, cảnh báo thiếu), Báo cáo cấp phát PPE theo: Cá nhân, Bộ phận, Thời gian
+C. Báo cáo quản lý vòng đời: Danh sách PPE sắp hết hạn/cần thay thế, Danh sách PPE quá hạn sử dụng, Lịch sử sử dụng PPE theo cá nhân / thiết bị
+D. Báo cáo kiểm soát & tuân thủ: Tình trạng cấp phát PPE theo định mức (đủ/thiếu), Danh sách vị trí chưa được cấp đủ PPE, Cảnh báo vi phạm quy định PPE.
+E. Báo cáo tài chính: Chi phí PPE theo: Bộ phận, Công trình/dự án, Thời gian (tháng/năm), Phân tích chi phí theo loại PPE
+F. Dashboard/cảnh báo: Cảnh báo tồn kho thấp, Cảnh báo PPE sắp hết hạn, KPI sử dụng PPE (tỷ lệ cấp phát đúng định mức, tần suất thay thế…).",,,
+9,3. Môi trường,Quản lý cơ sở dữ liệu quan trắc môi trường,"- Quản lý điểm quan trắc: khí thải, nước thải, tiếng ồn, rung, bụi
+- Nhập kết quả quan trắc định kỳ (thủ công, từ phần phần mềm QTTĐ, dùng AI số hóa Phiếu kết quả QT)
+- So sánh kết quả với QCVN áp dụng - tự động đánh giá đạt/không đạt
+- Cảnh báo tự động khi vượt ngưỡng cho phép
+- Lịch sử quan trắc & xu hướng theo thời gian","- Loại quan trắc (khí thải, nước thải, nước ngầm, tiếng ồn, bụi…)
+- Vị trí/khu vực quan trắc
+- Thông số quan trắc (SO2, NOx, BOD, COD, pH, TSS, dB, …)
+- Giá trị đo (QTTĐ, QT định kỳ)
+- Thời gian lấy mẫu/thời gian đo
+- Tần suất quan trắc
+- QCVN/giá trị giới hạn áp dụng
+- Đơn vị thực hiện quan trắc
+- File kết quả đo/biên bản/phiếu phân tích.","- Danh sách kết quả quan trắc theo điểm & thời gian
+- So sánh kết quả với QCVN (đạt/không đạt)
+- Cảnh báo khi thông số vượt ngưỡng
+- Biểu đồ xu hướng môi trường theo thời gian
+- Báo cáo quan trắc định kỳ (tháng/quý/năm)
+- Dữ liệu tích hợp cho hệ thống IoT/API (nếu có).
+- Thông báo/nhắc nhỡ chu kỳ thực hiện tiếp theo.","- Phiếu kết quả quan trắc định kỳ ở dạng giấy và file PDF;
+- Dữ liệu quan trắc tự động  ở dạng file excel; phần mềm theo dõi, quản lý dữ liệu QTTĐ có thể chia sẽ dữ liệu API",,
+10,,Quản lý Trạm quan trắc tự động (QTTĐ),"- Quản lý vận hành trạm QTTĐ
+- Quản lý hồ sơ, kế hoạch hiệu chuẩn, kiểm định (HC/KĐ) định kỳ và HC/KĐ đột xuất
+- Quản lý kế hoạch bảo trì, bảo dưỡng thiết bị hằng tháng
+- Quản lý hồ sơ sợ cố thiết bị
+- Kết quả quan trắc đối chứng
+- Quản lý tem niêm phong","- Nhật ký vận hành hệ thống
+- Dữ liệu QTTĐ (thông số, giá trị, trạng thái thiết bị)
+- Hồ sơ HC/KĐ định kỳ và đột xuất, văn bản kế hoạch HC/KĐ
+- Kế hoạch bảo trì, bảo dưỡng thiết bị hằng tháng
+- Văn bản báo cáo sự cố, BBSV, Phiếu đề xuất QT, Phiếu kết quả QT sự cố
+- Phiếu kết quả QT đối chứng
+- Biên bản niêm phong và hình ảnh tem niêm phong","- Báo cáo công tác Quản lý trạm QTTĐ (theo tháng, quý, năm)
+- Quản lý kế hoạch HC/KĐ (lịch tuân thủ, nhắc việc trước hạn, cảnh báo khi quá hạn), hồ sơ HC/KĐ, tem HC/KĐ
+- Quản lý công tác vận hành, bảo trì, khắc phục sự cố (Ghi nhận sự cố - phân loại sự cố - BP khắc phục - xác nhận hoàn thành - lưu hồ sơ)
+- Quản lý công tác thay thế thiết bị
+- Quản lý Tem niêm phong","- Hiện đã có Phần mềm theo dõi, quản lý dữ liệu QTTĐ;
+- Dữ liệu quan trắc tự động  ở dạng file excel; phần mềm theo dõi, quản lý dữ liệu QTTĐ có thể chia sẽ dữ liệu API
+- Hồ sơ HC/KĐ ở dạng giấy và file PDF;
+- Các VB pháp lý có liên quan ở dạng giấy và PDF;
+- Tem niêm phong, tem HC/KĐ ở dạng hình ảnh",QT.18.13,
+11,,Kê khai nộp phí bảo vệ môi trường đối với khí thải,"- Tính  phí bảo vệ môi trường đối với khí thải
+- Tạo tờ khai nộp phí bảo vệ môi trường đối với khí thải","- Kết quả quan trắc từ cơ sở dữ liệu quan trắc (dữ liếu xuất tự động kết hợp nhập và chỉnh bằng tay)
+- Báo cáo thời gian hoạt động của hệ thống bụi, khí thải
+- Các hồ sơ và văn bản có liên quan (Thông báo nộp phí, Phiếu tiếp nhận hồ sơ, ....)","- Tờ khai nộp phí bảo vệ môi trường đối với khí thải
+- Quản lý hồ sơ nộp phí khí thải (theo dõi trạng thái kế khai)
+- Đối soát dữ liệu tính phí với dữ liệu quan trắc",Tài liệu dạng giấy và file PDF,,
+BS,,"Giám sát đối tượng phát tán khói, bụi","- Quản lý tập trung các Camera AI giám sát khói, bụi
+- Theo dõi, ghi nhận các sự kiện phát tán khói, bụi theo thời gian thực.
+- Truy xuất báo cáo theo lịch cài đặt (tháng, quý, năm,..), hình ảnh, video,..",- Dữ liệu đầu ra của phần mềm Camera,"- Giao diện quản lý tập trung thiết bị
+- Báo cáo Theo dõi, phân tích",Thiết bị Camera & phần mềm theo dõi.,,
+12,4. Sức khỏe NLĐ,Quản lý hồ sơ sức khỏe NLĐ,"- Quản lý hồ sơ sức khỏe điện tử cá nhân toàn bộ NLĐ
+- Quản lý lịch sử khám sức khỏe: đầu vào, định kỳ, chuyên khoa, bệnh lý, TNLĐ, bệnh nghề nghiệp, chuyển đổi vị trí
+- Lập & quản lý kế hoạch khám sức khỏe theo năm/bộ phận/vị trí/nguy cơ
+- Ghi nhận & cập nhật kết quả khám sức khỏe từng đợt
+- Phân loại sức khỏe (I–V) & đánh giá phù hợp vị trí việc làm
+- Theo dõi tiếp xúc nghề nghiệp theo vị trí/khu vực & thời gian
+- Quản lý hồ sơ bệnh nghề nghiệp (nghi ngờ/xác định)
+- Theo dõi diễn biến sức khỏe, bệnh lý & xu hướng dài hạn
+- Cảnh báo NLĐ đến hạn khám/không đủ điều kiện sức khỏe
+- Gắn hồ sơ sức khỏe với hồ sơ nhân sự.","1. Thông tin NLĐ:
+Số CCCD/Mã NV; Ngày sinh; Giới tính; Bộ phận; Vị trí công việc; Thâm niên; Yếu tố nguy cơ nghề nghiệp liên quan.
+2. Dữ liệu kế hoạch & tổ chức khám:
+Danh sách NLĐ theo đợt; Loại khám (đầu vào/định kỳ/chuyên khoa/bệnh lý/TNLĐ/chuyển đổi vị trí/bệnh nghề nghiệp); Kỳ khám (tháng/năm); Lịch khám; Đơn vị y tế; Danh mục hạng mục khám.
+3. Kết quả khám sức khỏe:
+Chỉ số lâm sàng; Cận lâm sàng; Kết luận; Phân loại sức khỏe; Khuyến nghị y tế; Hạn chế công việc; Ngày khám; Đơn vị kết luận.
+4. Dữ liệu tiếp xúc & bệnh nghề nghiệp:
+Vị trí/công việc có yếu tố có hại; Yếu tố tiếp xúc; Thời gian & mức độ tiếp xúc; Kết quả khám bệnh nghề nghiệp; Kết luận nghi ngờ/xác định.
+5. Hồ sơ y tế & tài liệu kèm theo:
+Tiền sử bệnh; Bệnh nền; Hồ sơ bệnh án; Phiếu khám; Kết quả xét nghiệm; File PDF/ảnh.","1. Hồ sơ sức khỏe điện tử NLĐ:
+Hồ sơ sức khỏe đầy đủ; Lịch sử khám; Lịch sử phân loại sức khỏe.
+2. Đánh giá & phân loại sức khỏe:
+Phân loại sức khỏe hiện tại; Đánh giá phù hợp vị trí làm việc; Khuyến nghị điều chỉnh công việc.
+3. Theo dõi & cảnh báo:
+Danh sách NLĐ đến hạn/chưa khám; NLĐ không đủ điều kiện sức khỏe; NLĐ có bệnh nghề nghiệp.
+4. Phân tích & báo cáo:
+Báo cáo khám sức khỏe định kỳ; Báo cáo bệnh nghề nghiệp; Xu hướng sức khỏe theo thời gian/bộ phận; Dashboard KPI sức khỏe.","Phần mềm y tế chỉ cập nhật dữ liệu, thống kê số liệu, chưa có sự liên kết Logic với nhau:
+- Phần mềm đang lưu trữ:
++ Kết quả khám sức khỏe tuyển dụng, Định kỳ
++ Cập nhật thông tin sơ cấp cứu tai nạn lao động mức độ tổn thương, thông tin chuyển viện, phân loại TNLĐ, chi phí y tế liên quan TNLĐ của từng nhân viên, bệnh lý chuyển viện
++ Cập nhật dữ liệu cấp phát thuốc: bệnh lý và thuốc cấp cho từng nhân viên
++ Danh mục thuốc vật tư y tế: Chỉ cập nhật tên thuốc, số lượng xuất nhập tồn đang được theo dõi trên PM SAP, cập nhật chi phí thuốc vật tư thủ công.
++ Danh mục yếu tố có hại chỉ tiêu khám BNN theo yếu tố có hại.
++ Sổ theo dõi sức khỏe NLĐ: đang ở bước cập nhật lịch sử khám sức khỏe của nhân viên qua các năm
++ Module trình ký danh sách khám BNN theo danh mục tiếp xúc yếu tố có hại nhưng chưa hoàn thiện để trình ký
++ Module hồ sơ nhà thầu khám sức khỏe định nhưng chưa hoàn thiện
++ Tín hiệu quẹt thẻ của nhân viên khi đến Trạm Y tế thăm khám nhận thuốc (tín hiệu thời gian vào và rời Trạm y tế của nhân viên)
++ Tín hiệu quẹt thẻ khi Tham gia khám sức khỏe dịnh kỳ (tín hiệu nhận sổ và nộp sổ khám)","QT.18.08, QT.18.12
+Các BM PL của QT",
+13,,Tai nạn lao động & Điều trị,"- Ghi nhận tai nạn lao động & bệnh lý chuyển viện
+- Quản lý hồ sơ giám định, điều trị & phục hồi
+- Theo dõi ảnh hưởng TNLĐ đến sức khỏe NLĐ
+- Liên kết hồ sơ sức khỏe & chi phí điều trị.","- Thông tin NLĐ
+- Thông tin TNLĐ/bệnh lý
+- Mức độ tổn thương
+- Hồ sơ điều trị, giám định
+- Chứng từ y tế liên quan.","- Hồ sơ TNLĐ theo NLĐ
+- Lịch sử điều trị & phục hồi
+- Đánh giá sức khỏe hậu TNLĐ
+- Báo cáo TNLĐ theo quy định.",,,
+14,,Quản lý nguồn lực & chi phí y tế,"- Quản lý vật tư, thuốc y tế & hạn sử dụng
+- Theo dõi xuất – nhập – tồn
+- Quản lý chi phí y tế: khám, điều trị, TNLĐ
+- Phân tích chi phí theo thời gian & loại hình.","- Danh mục vật tư y tế
+- Định mức tồn kho
+- Thông tin xuất – sử dụng
+- Thông tin chi phí y tế.","- Danh sách tồn kho vật tư y tế
+- Cảnh báo vật tư sắp hết hạn / sắp hết tồn
+- Nhật ký sử dụng vật tư y tế
+- Báo cáo tiêu hao vật tư theo thời gian
+- Đề xuất kế hoạch mua sắm.",,,
+15,5. Quản lý Nhà thầu,Đánh giá năng lực HSSE,"- Hồ sơ năng lực HSSE của nhà thầu
+- Tiêu chí chấm điểm & xếp loại nhà thầu theo HSSE
+- Danh sách nhà thầu được duyệt/cấm .","- Thông tin nhà thầu (tên, mã, lĩnh vực)
+- Hồ sơ pháp lý nhà thầu
+- Hồ sơ năng lực HSSE
+- Kết quả đánh giá/kiểm tra HSSE
+- Tiêu chí & thang điểm đánh giá HSSE
+- Danh sách nhân sự chủ chốt
+- Hợp đồng/kế hoạch thi công
+- File hồ sơ đính kèm.","- Hồ sơ nhà thầu trên hệ thống
+- Trạng thái phê duyệt HSSE
+- Xếp hạng năng lực HSSE nhà thầu
+- Cảnh báo hồ sơ sắp hết hạn
+- Danh sách nhà thầu không đủ điều kiện
+- Báo cáo đánh giá HSSE nhà thầu.",Hiện tại chưa có dữ liệu. Đưa vào phân kỳ sau để triển khai hoặc sau khi có dữ liệu đánh giá.,,
+16,,Đánh giá & xếp hạng định kỳ,"- Đánh giá hiệu quả HSSE nhà thầu theo quý/năm
+- Bảng xếp hạng nhà thầu theo điểm HSSE
+- Cơ sở dữ liệu phục vụ đấu thầu lần sau.","- Tiêu chí đánh giá định kỳ
+- Trọng số từng tiêu chí
+- Kết quả thi công thực tế
+- Nhật ký vi phạm & CAPA
+- Nhận xét của đơn vị giám sát
+- Người đánh giá.","- Kết quả xếp hạng nhà thầu
+- Báo cáo đánh giá định kỳ HSSE
+- Danh sách nhà thầu đạt/không đạt
+- Lịch sử đánh giá nhà thầu
+- Cơ sở dữ liệu phục vụ lựa chọn nhà thầu.",,,
+17,6. Trình ký & Quản lý văn bản,Workflow trình ký điện tử: Biên bản sự việc (nội bộ & nhà thầu),"- Tạo biên bản sự việc từ dữ liệu sự cố
+- Áp dụng mẫu biên bản chuẩn theo từng loại sự việc (tai nạn, vi phạm, sự cố thiết bị…)
+- Khai báo đầy đủ thông tin: Thời gian, địa điểm, diễn biến; Đối tượng liên quan (nội bộ/nhà thầu)
+- Đính kèm bằng chứng: Hình ảnh hiện trường; Video/file liên quan
+- Thiết lập danh sách ký: Người lập biên bản; Người liên quan, BP liên quan,...;Đại diện nhà thầu: Người được ủy quyền/quản lý
+- Workflow ký: Ký tuần tự hoặc song song; Có thể ký trực tiếp trên mobile/tablet tại hiện trường
+- Xác nhận điện tử: Ký số/ký tay điện tử
+- Ghi nhận ý kiến từng bên khi ký
+- Tự động khóa chỉnh sửa sau khi hoàn tất ký
+- Theo dõi trạng thái ký theo thời gian thực
+- Nhắc hạn ký (notification/email)
+- Lưu vết đầy đủ lịch sử (audit log)
+- Liên kết với: Hồ sơ sự cố; Hồ sơ nhà thầu/nhân sự
+- Tra cứu, tìm kiếm biên bản theo nhiều tiêu chí.","- Loại biên bản sự việc
+- Mã/ID biên bản 
+- Thời gian, địa điểm xảy ra
+- Mô tả chi tiết sự việc
+- Danh sách đối tượng liên quan: Nhân sự nội bộ, Nhà thầu
+- Thông tin đơn vị/nhà thầu liên quan
+- Danh sách người ký: người lập, vi phạm, liên quan, phê duyệt…)
+- Hình thức ký (ký số/ký tay điện tử)
+- File đính kèm: Hình ảnh hiện trường, Video, Biên bản scan (nếu có)
+- Ý kiến nếu có
+- Thời hạn hoàn tất ký
+- Cấu hình workflow (tuần tự / song song).","- Trạng thái biên bản: Chờ ký/đang ký/đã hoàn tất/bị từ chối
+- Biên bản sự việc hoàn chỉnh (file PDF)
+- Chữ ký điện tử của các bên liên quan
+- Lịch sử ký chi tiết: Ai ký, Thời gian ký, Ý kiến khi ký
+- Nhật ký hệ thống (audit log)
+- Thông báo: Nhắc ký, Ký thành công/từ chối
+- Hồ sơ biên bản được lưu trữ: Không cho chỉnh sửa sau khi hoàn tất
+- Liên kết dữ liệu:Hồ sơ sự cố; Hồ sơ nhà thầu/nhân sự
+- Dữ liệu phục vụ báo cáo: Thống kê số lượng biên bản, Tỷ lệ ký đúng hạn, Thời gian xử lý trung bình","- Luồng lập và trình ký: Lập bb giấy tại hiện trường kèm theo video, hình ảnh, bb giải trình,… => Người vi phạm, người liên quan, người lập ký vào bb giấy => Tạo phiếu ký số trên Eoffice nhập/chọn các trường thông tin cơ bản như: Bộ phận, số bb giấy, nội dung tóm tắt của bb, chọn cá nhân các BP tham gia ký theo từng trường hợp quy định cụ thể => đính kèm bb scan và hồ sơ liên quan, video, hình ảnh => Trình ký => các cá nhân được chọn ký duyệt trong luồng phê duyệt tuần tự đến khi người cuối cùng phê duyệt bb.
+- Luồng xử lý: Sau khi bb hoàn thiện ký duyệt người trình ký chia sẻ thủ công đến các user xử lý tiếp theo: nếu bb xử lý kỷ luật thì gửi P.NS, nếu phạt tiền gửi phòng kế toán, nếu khóa thẻ người vi phạm gửi BP xử lý khóa tín hiệu thẻ,....(được hiểu như gán trách nhiệm xử lý, khắc phục,...).
+- Luồng lưu trữ dữ liệu: Sau khi bb hoàn thiện ký duyệt, BP lập bb nhập thủ công nội dung bb lên phần mềm QUẢN LÝ BIÊN BẢN SỰ VIỆC và chọn BP xử lý tương tự tại mục """"Luồng xử lý"""" trên. Các BP liên quan sau khi xử lý xong tiến hành vào phần mềm cập nhật kết quả xử lý.
+(Phần mềm BBSV hiện tại do nội bộ Hòa Phát xây dựng, có chức năng tổng hợp dữ liệu, tra cứu, tìm kiếm, truy xuất).
+* Khó khăn:
+- Còn lập bản giấy, hố sơ liên quan 01 vụ việc phân tán nhiều kênh, nhập liệu thủ công, tìm kiếm thông tin khó khăn,...
+- Chưa có sự cảnh báo nhắc hạn ký duyệt, trễ hạn
+- Chưa tự động gán trách nhiệm khắc phục, xử lý
+- Chưa liên kết với user nhân sự, nhà thầu
+- Chưa có báo cáo tổng thể đầy đủ, trực quan hay phân tích đánh giá theo lĩnh vực/BP/khu vực,...","QT.11
+HD.11.01
+Các BM, PL liên quan QT",
+18,,Workflow trình ký điện tử: các văn bản khác,"- Tạo phiếu ký số
+- Workflow phê duyệt đa cấp có thể cấu hình
+- Ký số điện tử tích hợp
+- Theo dõi trạng thái & nhắc hạn xử lý.
+- Tìm kiếm, truy xuất,….","- Loại hồ sơ/văn bản trình ký
+- Nội dung văn bản
+- Người lập
+- Danh sách cấp phê duyệt
+- Thời hạn phê duyệt
+- File đính kèm
+- Ghi chú/yêu cầu chỉnh sửa.","- Trạng thái workflow (chờ ký/đã ký/từ chối)
+- Lịch sử phê duyệt & chữ ký điện tử
+- Bản văn bản đã phê duyệt
+- Thông báo tiến độ trình ký
+- Hồ sơ lưu trữ sau phê duyệt.","Trình ký phân tán nhiều kênh: ký bản giấy => ký Eofice => lưu trữ, theo dõi thủ công,",,
+19,"7. Phân tích, báo cáo",Dashboard Tổng hợp HSSE,"- Tổng hợp dữ liệu từ tất cả các module HSSE
+- Xây dựng dashboard KPI đa chiều (Môi trường, Sức khỏe, An toàn, Tuân thủ).",,,,,
+20,,Phân tích Xu hướng & Dự báo,"- Phân tích xu hướng, so sánh giữa các đơn vị/khu vực/Thời gian
+- Phân tích liên thông dữ liệu (cross-module analytics)
+- Cảnh báo sớm & dự báo rủi ro
+- Hỗ trợ ra quyết định cấp quản lý.",,,,,
+21,8. PCCC,Quản lý tập trung PCCC,"- Dasboard theo dõi từng vị trí/hạng mục
+- Tình trạng hoạt động của thiết bị, hệ thống (Normal/Disconect/Alarm)","Tín hiệu từ đầu báo, tủ báo cháy trung tâm, tủ điều khiển bơm, tủ xả khí,...","- Dasboard theo dõi từng vị trí/hạng mục
+- Tình trạng hoạt động của thiết bị, hệ thống (Normal/Disconect/Alarm)","Thiết bị tủ báo cháy trung tâm, đầu báo, tủ điều khiển,... chưa có phần mềm.","Hồ sơ, bản vẽ thi công, hoàn công",
+22,"9. Hạ tầng phần cứng, phần mềm CNTT","- Kiến trúc hệ thống
+- CSDL
+- Khả năng tích hợp, mở rộng
+- ...","- Phát triển trên nền tảng nào
+- Platform có khả năng tùy chỉnh theo nhu cầu
+- Có bộ giải pháp theo tiêu chuẩn ngành thép",,,,,
+,,Sizing server,Đảm bảo giải pháp HSSE hoạt động ổn định,,,,,
+,,,,,,,,
